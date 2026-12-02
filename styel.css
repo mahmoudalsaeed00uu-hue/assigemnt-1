@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f7f8fb, #eceef3);
+}
+
+.card {
+  width: 327px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 10px 24px 24px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(20, 30, 60, 0.15);
+}
+
+/* Cover image: put your photo in img/cover.jpg */
+
+.cover {
+  height: 158px;
+  margin: 0 -14px;
+  border-radius: 10px;
+  background:
+    url("bat.jpg") center / cover,
+    linear-gradient(120deg, #1b2a6b, #2b6cd6 45%, #e8532f);
+}
+
+/* Avatar: put your photo in img/avatar.jpg */
+.avatar {
+  width: 116px;
+  height: 116px;
+  margin: -58px auto 0;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  background:
+    url("bat.jpg") center / cover,
+    #c9ced8;
+  position: relative;
+}
+
+h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #0f1a3a;
+  margin-top: 16px;
+}
+
+.job {
+  font-size: 17px;
+  color: #6b7280;
+  margin-top: 6px;
+}
+
+.location {
+  font-size: 14px;
+  color: #6b7280;
+  margin-top: 14px;
+}
+
+.location i { margin-right: 4px; }
+
+/* Stats */
+.stats {
+  display: flex;
+  margin-top: 18px;
+  border-top: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 12px 0;
+}
+
+.stat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-right: 1px solid #e5e7eb;
+}
+
+.stat:last-child { border-right: none; }
+
+.stat strong {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.stat span {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.stat i { color: #f5b301; }
+
+/* Buttons */
+.buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.btn {
+  flex: 1;
+  padding: 13px 0;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.primary {
+  background: #3b6fe8;
+  color: #fff;
+}
+
+.secondary {
+  background: #e8eaee;
+  color: #111827;
+}
+
+.btn:hover { opacity: 0.9; }
